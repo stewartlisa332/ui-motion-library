@@ -1,0 +1,586 @@
+[
+  {
+    "num": 1,
+    "file": "demos/01-cursor-trail.html",
+    "name": "拖尾",
+    "category": "光标实验室",
+    "source": "自研",
+    "description": "滑动时生成彩色圆点拖尾，缩小上浮淡出"
+  },
+  {
+    "num": 2,
+    "file": "demos/02-click-ripple.html",
+    "name": "点击波纹",
+    "category": "光标实验室",
+    "source": "自研",
+    "description": "点击处圆环波纹扩散淡出"
+  },
+  {
+    "num": 3,
+    "file": "demos/03-magnetic-button.html",
+    "name": "磁吸",
+    "category": "光标实验室",
+    "source": "自研",
+    "description": "指针靠近时按钮被轻微吸向指针，位移封顶"
+  },
+  {
+    "num": 4,
+    "file": "demos/04-ipad-cursor.html",
+    "name": "iPad吸附",
+    "category": "光标实验室",
+    "source": "苹果风",
+    "description": "方块光标靠近按钮时吸附并变形贴合按钮"
+  },
+  {
+    "num": 5,
+    "file": "demos/05-star-trail.html",
+    "name": "星星拖尾",
+    "category": "光标实验室",
+    "source": "自研",
+    "description": "划过撒金色星星，旋转上升淡出"
+  },
+  {
+    "num": 6,
+    "file": "demos/06-bubble-trail.html",
+    "name": "泡泡拖尾",
+    "category": "光标实验室",
+    "source": "自研",
+    "description": "划过冒出描边泡泡上浮放大淡出"
+  },
+  {
+    "num": 7,
+    "file": "demos/07-smear-trail.html",
+    "name": "涂抹残影",
+    "category": "光标实验室",
+    "source": "自研",
+    "description": "划过留下紫青渐变涂抹条并横向拉伸淡出"
+  },
+  {
+    "num": 8,
+    "file": "demos/08-shine-title.html",
+    "name": "动画文字与背景（流光扫过标题）",
+    "category": "组件源图鉴",
+    "source": "React Bits",
+    "description": "渐变流光在标题文字内循环扫过"
+  },
+  {
+    "num": 9,
+    "file": "demos/09-spotlight-3d-card.html",
+    "name": "聚光灯/3D卡/Bento",
+    "category": "组件源图鉴",
+    "source": "Aceternity",
+    "description": "划过卡片时聚光跟随指针且卡片3D倾斜"
+  },
+  {
+    "num": 10,
+    "file": "demos/10-count-up.html",
+    "name": "克制的微交互（数字滚动）",
+    "category": "组件源图鉴",
+    "source": "Motion Primitives",
+    "description": "数字以 easeOutCubic 滚动到目标值，可点再滚一次"
+  },
+  {
+    "num": 11,
+    "file": "demos/11-apple-switch.html",
+    "name": "苹果味的成品件（苹果开关）",
+    "category": "组件源图鉴",
+    "source": "Cult UI",
+    "description": "开关滑块带回弹滑动，开启变绿"
+  },
+  {
+    "num": 12,
+    "file": "demos/12-accordion.html",
+    "name": "给现有组件加动画（手风琴）",
+    "category": "组件源图鉴",
+    "source": "Animate UI",
+    "description": "内容高度平滑展开/收起，箭头旋转180度"
+  },
+  {
+    "num": 13,
+    "file": "demos/13-thinking-orb.html",
+    "name": "AI界面特效（思考光球+边框光束）",
+    "category": "组件源图鉴",
+    "source": "Libraries.dev",
+    "description": "彩色光球旋转脉冲，胶囊边框有光束绕行"
+  },
+  {
+    "num": 14,
+    "file": "demos/14-jelly-spring-net.html",
+    "name": "果冻+弹簧网",
+    "category": "苹果风动效",
+    "source": "自研",
+    "description": "方块坠落触网压扁、网下陷、回弹过冲后落定，可重播"
+  },
+  {
+    "num": 15,
+    "file": "demos/15-spring-physics.html",
+    "name": "弹簧物理",
+    "category": "苹果风动效",
+    "source": "苹果风",
+    "description": "调劲度/阻尼滑杆，小球以弹簧积分弹向另一端并过冲"
+  },
+  {
+    "num": 16,
+    "file": "demos/16-aurora-bg.html",
+    "name": "极光渐变",
+    "category": "背景实验室",
+    "source": "自研",
+    "description": "三团彩色光晕缓慢漂移变色，适合 Hero 大标题底"
+  },
+  {
+    "num": 17,
+    "file": "demos/17-dot-grid-bg.html",
+    "name": "点阵网格",
+    "category": "背景实验室",
+    "source": "Aceternity",
+    "description": "细点阵打底，一团光晕左右扫过"
+  },
+  {
+    "num": 18,
+    "file": "demos/18-contour-bg.html",
+    "name": "等高线地形",
+    "category": "背景实验室",
+    "source": "自研",
+    "description": "同心线圈扩散如地图等高线"
+  },
+  {
+    "num": 19,
+    "file": "demos/19-vertical-rhythm.html",
+    "name": "竖屏动效节奏",
+    "category": "竖屏动效",
+    "source": "自研",
+    "description": "1080×1920节奏：1秒钩子、五章推进、胶囊字幕、五段进度条"
+  },
+  {
+    "num": 20,
+    "file": "demos/20-logo-testbench.html",
+    "name": "Logo规范测试台",
+    "category": "Logo规范",
+    "source": "自研",
+    "description": "拖动改 Logo 尺寸、切黑底反白、套圆形头像裁切、看16px小尺寸"
+  },
+  {
+    "num": 21,
+    "file": "demos/21-typewriter.html",
+    "name": "打字机",
+    "category": "文字",
+    "source": "React Bits · TextType",
+    "description": "等宽字逐格打出，末尾光标闪"
+  },
+  {
+    "num": 22,
+    "file": "demos/22-split-bounce.html",
+    "name": "逐字弹跳",
+    "category": "文字",
+    "source": "React Bits · Split Text",
+    "description": "每个字错开延迟上下弹跳"
+  },
+  {
+    "num": 23,
+    "file": "demos/23-gradient-text.html",
+    "name": "渐变流动字",
+    "category": "文字",
+    "source": "React Bits · Gradient Text",
+    "description": "彩虹渐变在字内流动"
+  },
+  {
+    "num": 24,
+    "file": "demos/24-blur-reveal.html",
+    "name": "模糊揭示",
+    "category": "文字",
+    "source": "Motion Primitives · Text Effect",
+    "description": "文字从模糊到清晰并上浮入场"
+  },
+  {
+    "num": 25,
+    "file": "demos/25-word-rotator.html",
+    "name": "词语轮播",
+    "category": "文字",
+    "source": "落地页 Hero 常用",
+    "description": "固定句式中关键词纵向滚动轮换"
+  },
+  {
+    "num": 26,
+    "file": "demos/26-liquid-button.html",
+    "name": "液态填充按钮",
+    "category": "按钮控件",
+    "source": "Libraries.dev 液态感",
+    "description": "悬停/点按时液体从底部涨起"
+  },
+  {
+    "num": 27,
+    "file": "demos/27-border-draw-button.html",
+    "name": "描边绘制按钮",
+    "category": "按钮控件",
+    "source": "Aceternity · Hover Border",
+    "description": "边框像画笔绕一圈完整画出闭合"
+  },
+  {
+    "num": 28,
+    "file": "demos/28-loading-button.html",
+    "name": "加载变形按钮",
+    "category": "按钮控件",
+    "source": "Cult UI · Loading",
+    "description": "点击缩成圆转圈，完成后变绿打勾"
+  },
+  {
+    "num": 29,
+    "file": "demos/29-slide-unlock.html",
+    "name": "滑动解锁",
+    "category": "按钮控件",
+    "source": "苹果滑动接听同款",
+    "description": "拖滑块到头变绿解锁，拖回左边重新上锁"
+  },
+  {
+    "num": 30,
+    "file": "demos/30-hold-confirm.html",
+    "name": "长按确认",
+    "category": "按钮控件",
+    "source": "防误触设计",
+    "description": "按住不放进度涨满才确认"
+  },
+  {
+    "num": 31,
+    "file": "demos/31-segmented-control.html",
+    "name": "滑动分段控件",
+    "category": "按钮控件",
+    "source": "苹果分段控件",
+    "description": "拖动滑块松手吸附最近一项，也可直接点选"
+  },
+  {
+    "num": 32,
+    "file": "demos/32-star-rating.html",
+    "name": "星级评分",
+    "category": "按钮控件",
+    "source": "评价控件",
+    "description": "点星星左侧全亮并带弹跳"
+  },
+  {
+    "num": 33,
+    "file": "demos/33-stepper.html",
+    "name": "数量步进器",
+    "category": "按钮控件",
+    "source": "购物车控件",
+    "description": "点加减数字从上方跳落换新值"
+  },
+  {
+    "num": 34,
+    "file": "demos/34-bento-grid.html",
+    "name": "Bento便当格",
+    "category": "卡片布局",
+    "source": "Aceternity · Bento Grid",
+    "description": "大小格拼版式，主格跨两行"
+  },
+  {
+    "num": 35,
+    "file": "demos/35-stacked-cards.html",
+    "name": "堆叠卡片",
+    "category": "卡片布局",
+    "source": "Cult UI 卡片组",
+    "description": "点一下三张卡扇形展开"
+  },
+  {
+    "num": 36,
+    "file": "demos/36-flip-card.html",
+    "name": "翻转卡",
+    "category": "卡片布局",
+    "source": "3D Card 变体",
+    "description": "点击3D翻面看背面"
+  },
+  {
+    "num": 37,
+    "file": "demos/37-expand-card.html",
+    "name": "展开卡",
+    "category": "卡片布局",
+    "source": "Cult UI · Expandable",
+    "description": "点标题平滑展开/收起详情"
+  },
+  {
+    "num": 38,
+    "file": "demos/38-skeleton.html",
+    "name": "骨架屏",
+    "category": "卡片布局",
+    "source": "加载占位",
+    "description": "数据未到先占位，微光扫过灰条"
+  },
+  {
+    "num": 39,
+    "file": "demos/39-parallax-stars.html",
+    "name": "视差星层",
+    "category": "卡片布局",
+    "source": "Aceternity · Hero Parallax",
+    "description": "划过时星层按远近不同幅度偏移"
+  },
+  {
+    "num": 40,
+    "file": "demos/40-glass-card.html",
+    "name": "毛玻璃卡",
+    "category": "卡片布局",
+    "source": "苹果材质",
+    "description": "半透明加背景模糊压在彩色底上"
+  },
+  {
+    "num": 41,
+    "file": "demos/41-rotating-border.html",
+    "name": "旋转渐变边框",
+    "category": "卡片布局",
+    "source": "Libraries.dev 光束变体",
+    "description": "彩虹渐变边框持续旋转"
+  },
+  {
+    "num": 42,
+    "file": "demos/42-toast-stack.html",
+    "name": "Toast堆叠",
+    "category": "反馈状态",
+    "source": "通知反馈",
+    "description": "点按钮通知逐条弹入堆叠"
+  },
+  {
+    "num": 43,
+    "file": "demos/43-progress-ring.html",
+    "name": "进度环",
+    "category": "反馈状态",
+    "source": "活动圆环同款",
+    "description": "圆环动画画到75%，点舞台重播"
+  },
+  {
+    "num": 44,
+    "file": "demos/44-striped-progress.html",
+    "name": "条纹进度条",
+    "category": "反馈状态",
+    "source": "上传进度",
+    "description": "斜纹流动且宽度涨到78%，点重播"
+  },
+  {
+    "num": 45,
+    "file": "demos/45-online-pulse.html",
+    "name": "在线脉冲点",
+    "category": "反馈状态",
+    "source": "状态指示",
+    "description": "绿点加扩散光圈表示在线直播"
+  },
+  {
+    "num": 46,
+    "file": "demos/46-success-check.html",
+    "name": "成功打勾绘制",
+    "category": "反馈状态",
+    "source": "支付成功页",
+    "description": "圆圈和勾逐笔绘制，点重播"
+  },
+  {
+    "num": 47,
+    "file": "demos/47-error-shake.html",
+    "name": "错误摇晃",
+    "category": "反馈状态",
+    "source": "表单校验",
+    "description": "输入框留空提交时红框摇晃"
+  },
+  {
+    "num": 48,
+    "file": "demos/48-badge-bounce.html",
+    "name": "徽章弹跳",
+    "category": "反馈状态",
+    "source": "未读数",
+    "description": "点击数字+1且徽章弹一下"
+  },
+  {
+    "num": 49,
+    "file": "demos/49-bell-swing.html",
+    "name": "铃铛摇摆",
+    "category": "反馈状态",
+    "source": "通知图标",
+    "description": "点铃铛绕顶部支点衰减摇摆"
+  },
+  {
+    "num": 50,
+    "file": "demos/50-bottom-nav.html",
+    "name": "底部导航指示器",
+    "category": "导航浮层",
+    "source": "移动端 Tab 栏",
+    "description": "白色指示块滑到选中项"
+  },
+  {
+    "num": 51,
+    "file": "demos/51-tab-underline.html",
+    "name": "标签页下划线",
+    "category": "导航浮层",
+    "source": "Animate UI · Tabs",
+    "description": "下划线跟随选中标签滑动"
+  },
+  {
+    "num": 52,
+    "file": "demos/52-side-drawer.html",
+    "name": "侧边抽屉",
+    "category": "导航浮层",
+    "source": "移动端菜单",
+    "description": "点菜单抽屉从左边滑出"
+  },
+  {
+    "num": 53,
+    "file": "demos/53-modal-zoom.html",
+    "name": "弹窗缩放",
+    "category": "导航浮层",
+    "source": "Animate UI · Dialog",
+    "description": "弹窗带回弹放大出现，遮罩淡入"
+  },
+  {
+    "num": 54,
+    "file": "demos/54-tooltip.html",
+    "name": "工具提示",
+    "category": "导航浮层",
+    "source": "Animate UI · Tooltip",
+    "description": "悬停或点按提示从上方弹出"
+  },
+  {
+    "num": 55,
+    "file": "demos/55-dropdown.html",
+    "name": "下拉菜单",
+    "category": "导航浮层",
+    "source": "Animate UI · Dropdown",
+    "description": "菜单从按钮下方带缩放展开"
+  },
+  {
+    "num": 56,
+    "file": "demos/56-breadcrumb.html",
+    "name": "面包屑",
+    "category": "导航浮层",
+    "source": "层级导航",
+    "description": "当前位置胶囊高亮，路径一眼可见"
+  },
+  {
+    "num": 57,
+    "file": "demos/57-dock-magnify.html",
+    "name": "程序坞放大",
+    "category": "导航浮层",
+    "source": "macOS Dock / React Bits",
+    "description": "悬停图标放大隆起，邻居跟随"
+  },
+  {
+    "num": 58,
+    "file": "demos/58-aurora-wall.html",
+    "name": "极光背景",
+    "category": "背景氛围",
+    "source": "React Bits · Aurora",
+    "description": "三团彩光缓慢流动变色"
+  },
+  {
+    "num": 59,
+    "file": "demos/59-dot-grid-wall.html",
+    "name": "点阵网格",
+    "category": "背景氛围",
+    "source": "Aceternity 点阵底",
+    "description": "细点阵打底营造科技感"
+  },
+  {
+    "num": 60,
+    "file": "demos/60-starfield.html",
+    "name": "星空闪烁",
+    "category": "背景氛围",
+    "source": "夜空背景",
+    "description": "星星错开延迟闪烁"
+  },
+  {
+    "num": 61,
+    "file": "demos/61-wavy-bg.html",
+    "name": "波浪底",
+    "category": "背景氛围",
+    "source": "Aceternity · Wavy",
+    "description": "两层波浪错速漂移"
+  },
+  {
+    "num": 62,
+    "file": "demos/62-noise-grain.html",
+    "name": "噪点颗粒",
+    "category": "背景氛围",
+    "source": "胶片质感",
+    "description": "细颗粒跳动去掉数码塑料感"
+  },
+  {
+    "num": 63,
+    "file": "demos/63-glow-follow.html",
+    "name": "光晕跟随",
+    "category": "背景氛围",
+    "source": "聚光灯背景",
+    "description": "手指/鼠标划过光晕跟随"
+  },
+  {
+    "num": 64,
+    "file": "demos/64-rays-bg.html",
+    "name": "放射光线",
+    "category": "背景氛围",
+    "source": "海报/抽奖背景",
+    "description": "放射光线缓慢旋转"
+  },
+  {
+    "num": 65,
+    "file": "demos/65-perspective-grid.html",
+    "name": "透视网格地面",
+    "category": "背景氛围",
+    "source": "复古未来风",
+    "description": "透视网格地面向观者推进"
+  },
+  {
+    "num": 66,
+    "file": "demos/66-dynamic-island.html",
+    "name": "灵动岛展开",
+    "category": "苹果风",
+    "source": "Cult UI · Dynamic Island",
+    "description": "点黑岛展开露出录音状态"
+  },
+  {
+    "num": 67,
+    "file": "demos/67-notification-stack.html",
+    "name": "通知堆叠展开",
+    "category": "苹果风",
+    "source": "iOS 通知中心",
+    "description": "点一下三条堆叠通知展开"
+  },
+  {
+    "num": 68,
+    "file": "demos/68-rubber-scroll.html",
+    "name": "橡皮筋滚动",
+    "category": "苹果风",
+    "source": "iOS 列表回弹",
+    "description": "下拉列表松手弹回"
+  },
+  {
+    "num": 69,
+    "file": "demos/69-elastic-list.html",
+    "name": "弹性列表",
+    "category": "苹果风",
+    "source": "iOS 按压反馈",
+    "description": "点任意行压扁再弹回"
+  },
+  {
+    "num": 70,
+    "file": "demos/70-photo-zoom.html",
+    "name": "照片放大",
+    "category": "苹果风",
+    "source": "iOS 照片查看",
+    "description": "点照片平滑放大，再点还原"
+  },
+  {
+    "num": 71,
+    "file": "demos/71-control-center.html",
+    "name": "控制中心开关",
+    "category": "苹果风",
+    "source": "iOS 控制中心",
+    "description": "点圆钮开关放大变蓝"
+  },
+  {
+    "num": 72,
+    "file": "demos/72-brightness-slider.html",
+    "name": "亮度滑杆",
+    "category": "苹果风",
+    "source": "iOS 亮度调节",
+    "description": "拖滑杆太阳变大变亮"
+  },
+  {
+    "num": 73,
+    "file": "demos/73-large-title.html",
+    "name": "大标题滚动收缩",
+    "category": "苹果风",
+    "source": "iOS 大标题",
+    "description": "框内下滚大标题收缩成导航栏样式"
+  }
+]

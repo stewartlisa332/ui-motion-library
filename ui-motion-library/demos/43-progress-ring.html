@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>进度环 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#ring{stroke-dasharray:503;stroke-dashoffset:503;transition:stroke-dashoffset 1.5s cubic-bezier(.4,0,.2,1)}
+</style></head><body>
+<header><b>43. 进度环</b><span>反馈状态 · 活动圆环同款</span></header>
+<main class="stage" id="stage"><svg width='190' height='190' viewBox='0 0 190 190'><circle cx='95' cy='95' r='80' fill='none' stroke='#26262f' stroke-width='15'/><circle id='ring' cx='95' cy='95' r='80' fill='none' stroke='#30d158' stroke-width='15' stroke-linecap='round' transform='rotate(-90 95 95)'/><text x='95' y='106' text-anchor='middle' fill='#fff' font-size='34' font-weight='700'>75%</text></svg><p style='color:#a3a3ad'>点任意处重播</p></main>
+<script>const r=document.getElementById('ring');function play(){r.style.transition='none';r.style.strokeDashoffset=503;requestAnimationFrame(()=>requestAnimationFrame(()=>{r.style.transition='';r.style.strokeDashoffset=503*0.25}))}play();document.getElementById('stage').onclick=play</script>
+</body></html>

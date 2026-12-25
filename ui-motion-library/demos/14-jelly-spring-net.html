@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>果冻+弹簧网 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+
+</style></head><body>
+<header><b>14. 果冻+弹簧网</b><span>苹果风动效 · 自研</span></header>
+<main class="stage" id="stage"><div style='text-align:center'><canvas id='cv' width='420' height='300' style='max-width:88vw'></canvas><br><button class='btn' id='b'>重播</button></div></main>
+<script>const cv=document.getElementById('cv'),x=cv.getContext('2d');let y,v,t;function play(){y=20;v=0;t=0;(function f(){t++;v+=0.55;y+=v;const netY=240,sag=Math.max(0,y+46-netY);if(y+46>netY){v-=(y+46-netY)*0.16;v*=0.86}const sq=Math.min(0.45,sag/90);x.clearRect(0,0,420,300);x.strokeStyle='rgba(255,255,255,.35)';for(let i=0;i<=10;i++){x.beginPath();x.moveTo(30+i*36,netY);x.quadraticCurveTo(210,netY+sag*1.4,390,netY);x.stroke()}x.fillStyle='#f472b6';const w=64*(1+sq),h=64*(1-sq);x.beginPath();x.roundRect(210-w/2,y,w,h,16);x.fill();if(t<240)requestAnimationFrame(f)})()}play();document.getElementById('b').onclick=play</script>
+</body></html>

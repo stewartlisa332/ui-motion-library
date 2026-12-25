@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标签页下划线 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.tabs{position:relative;display:flex;gap:8px;border-bottom:1px solid #2a2a35;padding-bottom:12px}.tabs button{background:none;border:0;color:#a3a3ad;font-size:17px;padding:6px 14px;cursor:pointer}.tabs button.on{color:#fff;font-weight:700}#line{position:absolute;bottom:-1px;height:3px;border-radius:9px;background:#22d3ee;transition:all .4s cubic-bezier(.34,1.3,.64,1)}
+</style></head><body>
+<header><b>51. 标签页下划线</b><span>导航浮层 · Animate UI · Tabs</span></header>
+<main class="stage" id="stage"><div class='tabs' id='tabs'><button>全部</button><button>进行中</button><button>已完成</button><i id='line'></i></div></main>
+<script>const btns=[...document.querySelectorAll('#tabs button')],line=document.getElementById('line');function sel(i){const b=btns[i];line.style.left=b.offsetLeft+'px';line.style.width=b.offsetWidth+'px';btns.forEach((x,j)=>x.classList.toggle('on',i===j))}sel(0);btns.forEach((b,i)=>b.onclick=()=>sel(i))</script>
+</body></html>

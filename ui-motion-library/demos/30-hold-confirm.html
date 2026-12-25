@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>长按确认 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#b{position:relative;overflow:hidden;width:230px;height:60px;border-radius:999px;border:1.5px solid #f87171;background:transparent;color:#fff;font-size:16px;cursor:pointer}#fill{position:absolute;inset:0;background:#dc2626;transform:scaleX(0);transform-origin:left}#b span{position:relative}
+</style></head><body>
+<header><b>30. 长按确认</b><span>按钮控件 · 防误触设计</span></header>
+<main class="stage" id="stage"><button id='b'><i id='fill'></i><span id='lab'>按住确认</span></button></main>
+<script>const b=document.getElementById('b'),f=document.getElementById('fill'),lab=document.getElementById('lab');let t0,raf;b.addEventListener('pointerdown',()=>{t0=performance.now();(function g(t){const p=Math.min(1,(t-t0)/1200);f.style.transform=`scaleX(${p})`;if(p>=1){lab.textContent='已确认 ✓';return}raf=requestAnimationFrame(g)})(t0)});['pointerup','pointerleave'].forEach(ev=>b.addEventListener(ev,()=>{cancelAnimationFrame(raf);if(lab.textContent!=='已确认 ✓')f.style.transform='scaleX(0)'}))</script>
+</body></html>

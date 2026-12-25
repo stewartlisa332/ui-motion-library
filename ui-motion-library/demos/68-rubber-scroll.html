@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>橡皮筋滚动 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.list{width:min(400px,90vw);background:#17171f;border-radius:22px;overflow:hidden;touch-action:none;cursor:grab}.list p{padding:19px 24px;border-bottom:1px solid rgba(255,255,255,.07);font-size:16px}.list p:last-child{border:0}
+</style></head><body>
+<header><b>68. 橡皮筋滚动</b><span>苹果风 · iOS 列表回弹</span></header>
+<main class="stage" id="stage"><div class='list' id='list'><p>列表行一</p><p>列表行二</p><p>列表行三</p><p>列表行四</p><p>列表行五</p></div><p style='color:#a3a3ad;margin-top:22px'>按住列表往下拉，松手回弹</p></main>
+<script>const l=document.getElementById('list');let startY=null;l.addEventListener('pointerdown',e=>{startY=e.clientY;l.setPointerCapture(e.pointerId);l.style.transition='none'});l.addEventListener('pointermove',e=>{if(startY===null)return;const d=Math.max(0,e.clientY-startY);l.style.transform=`translateY(${d*0.42}px)`});l.addEventListener('pointerup',()=>{startY=null;l.style.transition='transform .65s cubic-bezier(.34,1.6,.64,1)';l.style.transform=''})</script>
+</body></html>

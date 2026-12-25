@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI界面特效（思考光球+边框光束） · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.orb{width:74px;height:74px;border-radius:50%;background:conic-gradient(#f472b6,#a78bfa,#22d3ee,#fbbf24,#f472b6);filter:blur(1px);animation:orb 2.4s linear infinite}@keyframes orb{to{transform:rotate(360deg) scale(1.08)}}.beam{padding:14px 28px;border-radius:999px;position:relative;background:#17171f}.beam::before{content:'';position:absolute;inset:-2px;border-radius:999px;background:conic-gradient(from var(--a,0deg),transparent 70%,#22d3ee,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;padding:2px;animation:bm 2s linear infinite}@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}@keyframes bm{to{--a:360deg}}
+</style></head><body>
+<header><b>13. AI界面特效（思考光球+边框光束）</b><span>组件源图鉴 · Libraries.dev</span></header>
+<main class="stage" id="stage"><div style='display:flex;gap:26px;align-items:center;flex-wrap:wrap;justify-content:center'><i class='orb'></i><div class='beam'>AI 正在思考…</div></div></main>
+<script></script>
+</body></html>

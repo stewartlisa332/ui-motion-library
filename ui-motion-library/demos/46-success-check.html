@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>成功打勾绘制 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#c{stroke-dasharray:465;stroke-dashoffset:465}#k{stroke-dasharray:110;stroke-dashoffset:110}.go #c{animation:dr .9s ease forwards}.go #k{animation:dr .5s .75s ease forwards}@keyframes dr{to{stroke-dashoffset:0}}
+</style></head><body>
+<header><b>46. 成功打勾绘制</b><span>反馈状态 · 支付成功页</span></header>
+<main class="stage" id="stage"><svg width='170' height='170' viewBox='0 0 170 170'><circle id='c' cx='85' cy='85' r='74' fill='none' stroke='#30d158' stroke-width='7' stroke-linecap='round' transform='rotate(-90 85 85)'/><path id='k' d='M52 88 L76 112 L120 62' fill='none' stroke='#30d158' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/></svg><p style='color:#a3a3ad'>点任意处重播</p></main>
+<script>const s=document.getElementById('stage');function play(){s.classList.remove('go');void s.offsetWidth;s.classList.add('go')}play();s.onclick=play</script>
+</body></html>

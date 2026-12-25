@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>翻转卡 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.flip{width:280px;height:190px;perspective:900px;cursor:pointer}.inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.4,0,.2,1)}.flip.on .inner{transform:rotateY(180deg)}.face{position:absolute;inset:0;border-radius:22px;display:grid;place-items:center;font-size:26px;backface-visibility:hidden}.front{background:linear-gradient(140deg,#2563eb,#22d3ee)}.back{background:linear-gradient(140deg,#db2777,#f59e0b);transform:rotateY(180deg)}.face small{font-size:13px;opacity:.8}
+</style></head><body>
+<header><b>36. 翻转卡</b><span>卡片布局 · 3D Card 变体</span></header>
+<main class="stage" id="stage"><div class='flip' id='f'><div class='inner'><div class='face front'>正面<br><small>点我翻面</small></div><div class='face back'>背面<br><small>再点翻回</small></div></div></div></main>
+<script>document.getElementById('f').onclick=e=>e.currentTarget.classList.toggle('on')</script>
+</body></html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给现有组件加动画（手风琴） · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.4,0,.2,1)}#p>div,#p>p{overflow:hidden}#p.open{grid-template-rows:1fr}#a{transition:transform .4s;display:inline-block}
+</style></head><body>
+<header><b>12. 给现有组件加动画（手风琴）</b><span>组件源图鉴 · Animate UI</span></header>
+<main class="stage" id="stage"><div class='card' style='width:min(460px,88vw)'><button id='h' style='all:unset;cursor:pointer;display:flex;justify-content:space-between;width:100%;font-size:17px'>展开详情 <span id='a'>⌄</span></button><div id='p'><p style='color:#a3a3ad;padding-top:12px;line-height:1.7'>这里是展开后的示例内容。高度用 grid-template-rows 平滑过渡，不用写死像素。</p></div></div></main>
+<script>const p=document.getElementById('p'),a=document.getElementById('a');document.getElementById('h').onclick=()=>{p.classList.toggle('open');a.style.transform=p.classList.contains('open')?'rotate(180deg)':''}</script>
+</body></html>

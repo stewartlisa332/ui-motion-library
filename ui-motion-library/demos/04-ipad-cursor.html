@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>iPad吸附 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#cur{position:fixed;width:22px;height:22px;border-radius:7px;background:rgba(255,255,255,.35);pointer-events:none;transition:all .18s ease-out;z-index:9}
+</style></head><body>
+<header><b>4. iPad吸附</b><span>光标实验室 · 苹果风</span></header>
+<main class="stage" id="stage"><button class='btn' id='b'>吸附我</button><i id='cur'></i></main>
+<script>const b=document.getElementById('b'),c=document.getElementById('cur');addEventListener('pointermove',e=>{const r=b.getBoundingClientRect(),near=Math.abs(e.clientX-(r.left+r.width/2))<r.width/2+26&&Math.abs(e.clientY-(r.top+r.height/2))<r.height/2+26;if(near){c.style.cssText=`left:${r.left-5}px;top:${r.top-5}px;width:${r.width+10}px;height:${r.height+10}px;border-radius:999px`}else{c.style.cssText=`left:${e.clientX-11}px;top:${e.clientY-11}px;width:22px;height:22px;border-radius:7px`}})</script>
+</body></html>

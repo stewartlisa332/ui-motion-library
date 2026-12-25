@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>堆叠卡片 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.stack{position:relative;width:230px;height:150px;cursor:pointer}.sc{position:absolute;inset:0;border-radius:20px;display:grid;place-items:center;font-size:22px;transition:transform .55s cubic-bezier(.34,1.4,.64,1)}.sc:nth-child(1){transform:rotate(-4deg)}.sc:nth-child(3){transform:rotate(4deg)}.stack.open .sc:nth-child(1){transform:translateX(-150px) rotate(-10deg)}.stack.open .sc:nth-child(3){transform:translateX(150px) rotate(10deg)}
+</style></head><body>
+<header><b>35. 堆叠卡片</b><span>卡片布局 · Cult UI 卡片组</span></header>
+<main class="stage" id="stage"><div class='stack' id='st'><div class='sc' style='background:#2563eb'>卡一</div><div class='sc' style='background:#db2777'>卡二</div><div class='sc' style='background:#059669'>卡三</div></div><p style='color:#a3a3ad;margin-top:130px'>点卡片展开 / 收起</p></main>
+<script>document.getElementById('st').onclick=e=>e.currentTarget.classList.toggle('open')</script>
+</body></html>

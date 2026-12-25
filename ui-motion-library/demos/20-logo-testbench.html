@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Logo规范测试台 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#box{width:260px;height:260px;margin:auto;display:grid;place-items:center;background:#fff;color:#111;border-radius:18px;transition:.3s}#logo{font-size:130px;line-height:1}#box.inv{background:#111;color:#fff}#box.round{border-radius:50%}
+</style></head><body>
+<header><b>20. Logo规范测试台</b><span>Logo规范 · 自研</span></header>
+<main class="stage" id="stage"><div style='text-align:center'><div id='box'><span id='logo'>◆</span></div><p style='margin:16px 0;color:#a3a3ad'>16px 小尺寸：<span style='font-size:16px'>◆</span></p><input id='sz' type='range' min='40' max='220' value='130'> <button class='btn' id='inv'>黑底反白</button> <button class='btn' id='round'>圆形裁切</button></div></main>
+<script>const box=document.getElementById('box');document.getElementById('sz').oninput=e=>document.getElementById('logo').style.fontSize=e.target.value+'px';document.getElementById('inv').onclick=()=>box.classList.toggle('inv');document.getElementById('round').onclick=()=>box.classList.toggle('round')</script>
+</body></html>

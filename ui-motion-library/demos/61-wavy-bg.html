@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>波浪底 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.wave{position:absolute;left:-25%;bottom:0;width:150%;height:190px}.w1{animation:drift 9s ease-in-out infinite alternate}.w2{animation:drift 6s ease-in-out infinite alternate-reverse}@keyframes drift{to{transform:translateX(9%)}}
+</style></head><body>
+<header><b>61. 波浪底</b><span>背景氛围 · Aceternity · Wavy</span></header>
+<main class="stage" id="stage"><h1 style='font-size:clamp(34px,7vw,60px);position:relative;z-index:2;margin-bottom:120px'>波浪底</h1><svg class='wave w1' viewBox='0 0 1200 160' preserveAspectRatio='none'><path d='M0,80 C200,150 400,10 600,80 C800,150 1000,10 1200,80 L1200,160 L0,160 Z' fill='rgba(34,211,238,.35)'/></svg><svg class='wave w2' viewBox='0 0 1200 160' preserveAspectRatio='none'><path d='M0,90 C220,20 420,150 640,90 C840,30 1020,140 1200,90 L1200,160 L0,160 Z' fill='rgba(167,139,250,.4)'/></svg></main>
+<script></script>
+</body></html>

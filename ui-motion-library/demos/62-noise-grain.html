@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>噪点颗粒 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#nz{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+</style></head><body>
+<header><b>62. 噪点颗粒</b><span>背景氛围 · 胶片质感</span></header>
+<main class="stage" id="stage"><h1 style='font-size:clamp(34px,7vw,60px);position:relative;z-index:2'>胶片颗粒感</h1><canvas id='nz'></canvas></main>
+<script>const cv=document.getElementById('nz'),x=cv.getContext('2d');cv.width=320;cv.height=200;setInterval(()=>{const im=x.createImageData(320,200);for(let i=0;i<im.data.length;i+=4){const v=Math.random()*255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=255}x.putImageData(im,0,0)},90)</script>
+</body></html>

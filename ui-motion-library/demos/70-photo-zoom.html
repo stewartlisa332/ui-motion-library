@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>照片放大 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.photo{width:250px;height:180px;border-radius:22px;background:linear-gradient(160deg,#38bdf8,#1e3a8a 70%);display:grid;place-items:center;font-size:84px;cursor:pointer;transition:all .6s cubic-bezier(.32,.72,0,1)}.photo.big{width:min(620px,92vw);height:min(440px,62vh);font-size:170px}
+</style></head><body>
+<header><b>70. 照片放大</b><span>苹果风 · iOS 照片查看</span></header>
+<main class="stage" id="stage"><div class='photo' id='ph'>🏔️</div><p style='color:#a3a3ad;margin-top:26px'>点照片放大 / 还原</p></main>
+<script>document.getElementById('ph').onclick=e=>e.currentTarget.classList.toggle('big')</script>
+</body></html>

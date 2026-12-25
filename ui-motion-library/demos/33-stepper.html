@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数量步进器 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.drop{animation:drop .38s cubic-bezier(.34,1.56,.64,1)}@keyframes drop{from{transform:translateY(-26px);opacity:0}}
+</style></head><body>
+<header><b>33. 数量步进器</b><span>按钮控件 · 购物车控件</span></header>
+<main class="stage" id="stage"><div style='display:flex;align-items:center;gap:22px'><button class='btn' id='minus'>−</button><b id='n' style='font-size:44px;min-width:70px;text-align:center'>1</b><button class='btn' id='plus'>＋</button></div></main>
+<script>let v=1;const n=document.getElementById('n');function set(d){v=Math.max(0,v+d);n.textContent=v;n.classList.remove('drop');void n.offsetWidth;n.classList.add('drop')}document.getElementById('plus').onclick=()=>set(1);document.getElementById('minus').onclick=()=>set(-1)</script>
+</body></html>

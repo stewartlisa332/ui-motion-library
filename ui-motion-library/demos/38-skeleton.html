@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>骨架屏 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.sk{border-radius:8px;background:linear-gradient(100deg,#23232e 40%,#34343f 50%,#23232e 60%);background-size:220% 100%;animation:sk 1.5s linear infinite}@keyframes sk{to{background-position:-220% 0}}
+</style></head><body>
+<header><b>38. 骨架屏</b><span>卡片布局 · 加载占位</span></header>
+<main class="stage" id="stage"><div class='card' style='width:min(440px,90vw)'><div class='sk' style='width:56px;height:56px;border-radius:50%'></div><div class='sk' style='height:18px;margin-top:20px;width:62%'></div><div class='sk' style='height:14px;margin-top:12px'></div><div class='sk' style='height:14px;margin-top:10px;width:78%'></div></div></main>
+<script></script>
+</body></html>

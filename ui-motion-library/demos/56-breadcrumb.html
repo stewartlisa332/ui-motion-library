@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>面包屑 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.crumb{display:flex;align-items:center;gap:10px;color:#a3a3ad;font-size:16px;flex-wrap:wrap;justify-content:center}.crumb span{cursor:pointer}.crumb span:hover{color:#fff}.crumb b{background:#fff;color:#111;padding:7px 18px;border-radius:999px}
+</style></head><body>
+<header><b>56. 面包屑</b><span>导航浮层 · 层级导航</span></header>
+<main class="stage" id="stage"><nav class='crumb'><span>首页</span> › <span>分类</span> › <span>列表</span> › <b>当前页</b></nav></main>
+<script></script>
+</body></html>

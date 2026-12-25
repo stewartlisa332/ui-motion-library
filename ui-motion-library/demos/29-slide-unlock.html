@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>滑动解锁 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+.track{width:min(380px,86vw);height:64px;border-radius:999px;background:#1c1c26;position:relative;display:grid;place-items:center;color:#a3a3ad;transition:background .3s;touch-action:none}.track.ok{background:#14532d;color:#fff}#thumb{position:absolute;left:5px;top:5px;width:54px;height:54px;border-radius:50%;background:#fff;color:#111;display:grid;place-items:center;font-size:26px;cursor:grab;font-style:normal}
+</style></head><body>
+<header><b>29. 滑动解锁</b><span>按钮控件 · 苹果滑动接听同款</span></header>
+<main class="stage" id="stage"><div class='track' id='tr'><i id='thumb'>›</i><span id='lab'>滑动解锁</span></div></main>
+<script>const tr=document.getElementById('tr'),th=document.getElementById('thumb'),lab=document.getElementById('lab');let drag=false;th.addEventListener('pointerdown',e=>{drag=true;th.setPointerCapture(e.pointerId)});th.addEventListener('pointermove',e=>{if(!drag)return;const r=tr.getBoundingClientRect(),max=r.width-64,x=Math.max(5,Math.min(5+max,e.clientX-r.left-27));th.style.left=x+'px';const ok=x>5+max-8;tr.classList.toggle('ok',ok);lab.textContent=ok?'已解锁 ✓':'滑动解锁'});th.addEventListener('pointerup',()=>drag=false)</script>
+</body></html>

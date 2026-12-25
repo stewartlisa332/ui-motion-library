@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>等高线地形 · UI集结库</title>
+<style>
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#0b0b10;color:#f5f5f7;min-height:100vh;display:flex;flex-direction:column}
+header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header b{font-size:17px}header span{color:#a3a3ad;font-size:13px}
+.stage{flex:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden;user-select:none;-webkit-user-select:none}
+.btn{background:#fff;color:#111;border:0;border-radius:999px;padding:12px 26px;font-size:15px;cursor:pointer}
+.card{background:#17171f;border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px}
+#rings i{position:absolute;left:50%;top:54%;border:1px solid rgba(52,211,153,.4);border-radius:48% 52% 55% 45%/52% 46% 54% 48%;transform:translate(-50%,-50%);animation:exp 5s linear infinite}@keyframes exp{from{width:60px;height:44px;opacity:.9}to{width:820px;height:560px;opacity:0}}
+</style></head><body>
+<header><b>18. 等高线地形</b><span>背景实验室 · 自研</span></header>
+<main class="stage" id="stage"><h1 style='font-size:clamp(34px,7vw,60px);position:relative;z-index:2'>等高线</h1><div id='rings'></div></main>
+<script>const r=document.getElementById('rings');for(let i=0;i<7;i++){const d=document.createElement('i');d.style.animationDelay=(-i*0.72)+'s';r.append(d)}</script>
+</body></html>
